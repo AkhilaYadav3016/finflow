@@ -1,0 +1,87 @@
+/* src/index.css */
+@import url('https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;0,9..40,600;1,9..40,300&display=swap');
+
+/* ── DARK THEME ── */
+:root,
+[data-theme='dark'] {
+  --bg:            #0f0f13;
+  --bg2:           #16161d;
+  --bg3:           #1e1e28;
+  --bg4:           #252533;
+  --border:        rgba(255,255,255,0.07);
+  --border2:       rgba(255,255,255,0.13);
+  --text:          #f0eff5;
+  --text2:         #9998b0;
+  --accent:        #7c6bfa;
+  --accent2:       #a594ff;
+  --accent3:       #c4b8ff;
+  --green:         #2dd4a0;
+  --green2:        #1a9e78;
+  --red:           #f04f5e;
+  --red2:          #c23847;
+  --amber:         #f5a623;
+  --teal:          #38b9cc;
+  --pink:          #e868a2;
+  --chart-grid:    rgba(255,255,255,0.05);
+  --chart-tick:    #9998b0;
+  --chart-border:  #16161d;
+  --modal-bg:      rgba(0,0,0,0.75);
+  --shadow:        0 4px 24px rgba(0,0,0,0.5);
+}
+
+/* ── LIGHT THEME ── */
+[data-theme='light'] {
+  --bg:            #f3f2f8;
+  --bg2:           #ffffff;
+  --bg3:           #eeecf8;
+  --bg4:           #e2dff2;
+  --border:        rgba(0,0,0,0.08);
+  --border2:       rgba(0,0,0,0.14);
+  --text:          #1a1828;
+  --text2:         #6b6880;
+  --accent:        #6255e8;
+  --accent2:       #4f43c4;
+  --accent3:       #3a31a0;
+  --green:         #0f9e72;
+  --green2:        #0a7857;
+  --red:           #d93b4a;
+  --red2:          #b02e3b;
+  --amber:         #c97d0a;
+  --teal:          #1a8fa0;
+  --pink:          #c04484;
+  --chart-grid:    rgba(0,0,0,0.06);
+  --chart-tick:    #6b6880;
+  --chart-border:  #ffffff;
+  --modal-bg:      rgba(0,0,0,0.45);
+  --shadow:        0 4px 24px rgba(0,0,0,0.12);
+}
+
+/* ── RESET & BASE ── */
+*, *::before, *::after { margin: 0; padding: 0; box-sizing: border-box; }
+
+html { font-size: 16px; }
+
+body {
+  font-family: 'DM Sans', sans-serif;
+  background: var(--bg);
+  color: var(--text);
+  min-height: 100vh;
+  overflow-x: hidden;
+  transition: background 0.3s ease, color 0.3s ease;
+  -webkit-font-smoothing: antialiased;
+}
+
+/* Scrollbar */
+::-webkit-scrollbar { width: 6px; height: 6px; }
+::-webkit-scrollbar-track { background: var(--bg2); }
+::-webkit-scrollbar-thumb { background: var(--bg4); border-radius: 3px; }
+
+/* Selection */
+::selection { background: rgba(124,107,250,0.3); }
+
+/* Transition all theme-sensitive props */
+.sidebar, .topbar, .card, .chart-card, .insight-card,
+.txn-table-wrap, .modal, .role-switcher,
+.search-input, .filter-select, .period-select {
+  transition: background 0.3s ease, border-color 0.3s ease, color 0.3s ease;
+}
